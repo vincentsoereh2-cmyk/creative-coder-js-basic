@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Method</title>
+</head>
+<body>
+
+    <script>
+        class Calculator{
+            PI = 3.14
+            area(r){
+                return this.PI*r**2
+            }
+            volume(r,h){
+                return this.area(r)*h
+            }
+
+        }
+        let calculator = new Calculator
+        console.log(calculator.volume(2,4))
+    </script>
+    
+</body>
+</html>

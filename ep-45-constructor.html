@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        class Car{
+            Name = ''
+            Wheels = 4
+            
+            constructor(name,wheels){
+                this.Name = name
+                this.Wheels = wheels
+                this.drive();
+            }
+            drive(){
+                console.log(this.Name + ' is drviing' + 'and it has ' + this.Wheels + ' wheels');
+            }
+        }
+
+        new Car('marcedes',4)
+        new Car('toyota',10);
+    </script>
+</body>
+</html>

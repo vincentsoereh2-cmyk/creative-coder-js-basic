@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Else</title>
+</head>
+<body>
+    
+    <script>
+        // condinations (if else)
+        // let tired = prompt('are u tired? "Yes / No" :')
+        // if (tired === 'yes'){
+        //     console.log('rest well')
+        // }else if (tired === 'no'){
+        //     console.log('work now')
+        // }else{
+        //     console.log('please enter yes or no')
+        // }
+
+        // let product_prices = [100,500,100,300,700,200,100];
+
+        // product_prices = product_prices.map(price => {
+        //     if (price === 100){
+        //         price -= 30
+        //         return price
+        //     }
+        // })
+        // console.log(product_prices)
+
+        let people = [
+            {name : 'Jhon',age : 20},
+            {name : 'Alice', age : 18,gender : 'f'},
+            {name : 'Backy', age : 24,gender : 'm'}
+        ]
+
+        people = people.map(person=>{
+            if (person.gender === 'm'){
+                person.gender = 'male'
+            }else if (person.gender === 'f'){
+                person.gender = 'female'
+            }else{
+                person.gender = 'unknown'
+            }
+            return person
+        });
+
+        console.log(people);
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Statement</title>
+</head>
+<body>
+    
+    <script>
+        // switch (2){
+        //     case 1:
+        //         console.log('one');
+        //         break;
+        //     case 2:
+        //         console.log('two');
+        //         break;
+        //     case 3:
+        //         console.log('three');
+        //         break;
+        //     default:
+        //         console.log('this is default');
+        // }
+
+        let people = [
+            {name : 'Jhon',age : 20},
+            {name : 'Alice', age : 18,gender : 'f'},
+            {name : 'Backy', age : 24,gender : 'm'}
+        ]
+
+        people = people.map(person=>{
+            switch (person.gender){
+                case 'm':
+                    person.gender = 'male'
+                    break;
+                case 'f':
+                    person.gender = 'female'
+                    break;
+                default:
+                    person.gender = 'unknown'
+            }
+            return person;
+        });
+        console.log(people);
+    </script>
+</body>
+</html>
